@@ -24,7 +24,9 @@
 </template>
 
 <script>
+	import badgeMix from '@/maxins/tabbar-badge.js'
 	export default {
+		mixins:[badgeMix],
 		data() {
 			return {
 				wh:0,

@@ -114,8 +114,8 @@
 		},
 		data() {
 			return {
-				show: true,
-				showSync: true,
+				show: false,
+				showSync: false,
 				searchVal: ''
 			}
 		},
@@ -240,7 +240,7 @@
 		flex-direction: row;
 		position: relative;
 		padding: 10px;
-		background-color: #C00000;
+		// background-color: #fff;
 	}
 
 	.uni-searchbar__box {
